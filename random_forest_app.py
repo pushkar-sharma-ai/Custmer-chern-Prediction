@@ -8,32 +8,19 @@ st.set_page_config(page_title="Random Forest - Customer Churn", page_icon="🌳"
 st.title("🌳 Customer Churn Prediction")
 st.write("Random Forest Classifier")
 
-# One CSV file only
-uploaded_file = st.sidebar.file_uploader(
-    "Upload customer_churn.csv",
-    type=["csv"],
-    accept_multiple_files=False
-)
+# Load the CSV file directly from the same folder as this Streamlit app.
+# Make sure customer_churn.csv is uploaded to the same GitHub repository
+# and is in the repository root alongside random_forest_app.py.
+from pathlib import Path
 
-# Hide the upload dropzone after a file has been uploaded
-if uploaded_file is not None:
-    st.markdown(
-        """
-        <style>
-        [data-testid="stFileUploaderDropzone"] {
-            display: none !important;
-        }
-        </style>
-        """,
-        unsafe_allow_html=True
-    )
+csv_path = Path(__file__).parent / "customer_churn.csv"
 
-if uploaded_file is None:
-    st.info("Sidebar se customer_churn.csv upload karo.")
+if not csv_path.exists():
+    st.error("customer_churn.csv file nahi mili. CSV ko random_forest_app.py ke same folder mein rakho aur GitHub par push karo.")
     st.stop()
 
 try:
-    df = pd.read_csv(uploaded_file)
+    df = pd.read_csv(csv_path)
 except Exception as error:
     st.error(f"CSV read nahi ho payi: {error}")
     st.stop()
