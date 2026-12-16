@@ -1,1 +1,3 @@
-ml-projects-aars4lhvadbx35ju7pf7gj
+streamlit
+pandas
+scikit-learn
