@@ -1,4 +1,1 @@
-streamlit
-pandas
-numpy
-scikit-learn
+ml-projects-aars4lhvadbx35ju7pf7gj
