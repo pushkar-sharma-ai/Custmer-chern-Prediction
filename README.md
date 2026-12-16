@@ -199,7 +199,7 @@ GitHub: https://github.com/pushkar-sharma-ai
 
 [🌐 Click Here — Customer Churn Prediction Live Demo](https://ml-projects-qcfr6ouqmsacdjg3dkmixn.streamlit.app/)
 ## Live Projects
-- [Loan Approval Prediction](PASTE_YOUR_LOAN_URL_HERE)
+- [Click Here - Loan Approval Prediction](ml-projects-aars4lhvadbx35ju7pf7gj)
 
 ---
 **Built with Python, Machine Learning and Streamlit.**
