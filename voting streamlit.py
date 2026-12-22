@@ -59,9 +59,8 @@ def metric_card(label, value):
 # Keep student_placement.csv in the same GitHub folder as this app.
 @st.cache_data
 def load_dataset():
-    from pathlib import Path
-    df = pd.read_csv(Path(__file__).parent / "student_placement.csv")
-    return df
+     df = pd.read_csv("student_placement.csv")
+     return df
     
 
 
