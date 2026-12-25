@@ -165,7 +165,7 @@ Customer Churn Prediction can be useful in several industries:
 
 Aspiring AI & Machine Learning Developer
 
-🔗 GitHub: [pushkar-sharma-ai]()
+🔗 GitHub: [pushkar-sharma-ai](https://github.com/pushkar-sharma-ai)
 
 ---
 
